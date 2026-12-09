@@ -25,7 +25,7 @@ def run_experiment(approximation: Approximation):
     )
     model = model.to(device)
 
-    baseline_logits = evaluate_model(model, tokenizer, test_data)
+    baseline_logits: torch.Tensor = evaluate_model(model, tokenizer, test_data)
 
     if approximation in (Approximation.ACTIVATION, Approximation.BOTH):
         for block in model.distilbert.transformer.layer:

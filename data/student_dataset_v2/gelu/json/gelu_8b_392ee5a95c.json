@@ -1,0 +1,815 @@
+{
+ "format": "hyper-approx design export 1",
+ "hyper_approx_version": "1.0.0",
+ "index": null,
+ "config": {
+  "target": {
+   "name": "gelu",
+   "domain": {
+    "interval": {
+     "lower": -8.0,
+     "upper": 4.0,
+     "lower_closed": true,
+     "upper_closed": true
+    }
+   }
+  },
+  "eval_domain": {
+   "interval": {
+    "lower": -160.0,
+    "upper": 160.0,
+    "lower_closed": true,
+    "upper_closed": true
+   }
+  },
+  "backend": "segmentwise_chebyshev_numpy",
+  "architecture": "combinational",
+  "continuity": "none",
+  "breakpoint_selection": "curvature",
+  "mode": "compare",
+  "coordinates": "local_offset",
+  "segments": 16,
+  "basis": "power",
+  "degree": 5,
+  "total_bits": 8,
+  "rounding": "round_nearest",
+  "overflow": "saturate",
+  "coefficient_rounding": "round_half_to_zero",
+  "coefficient_overflow": "saturate",
+  "requantize": "every_op",
+  "clip_below": 0.0,
+  "clip_above": "identity",
+  "monotone": null,
+  "monotone_scope": "boundaries",
+  "monotone_tolerance": 0.0,
+  "max_jump": null,
+  "max_jump_clip": null,
+  "explicit_breakpoints": null,
+  "breakpoint_search": null,
+  "seed_strategy": null,
+  "symmetry": null,
+  "role_sizing": "exhaustive",
+  "role_pins": [],
+  "io_headroom": true,
+  "architecture_parameters": []
+ },
+ "design": {
+  "schedule": {
+   "segments": {
+    "starts": [
+     -8.0,
+     -2.7279213433551908,
+     -2.1058958666984053,
+     -1.5098566939336784,
+     -0.9297881666149673,
+     -0.6501554873492246,
+     -0.4201046781448637,
+     -0.21166199559709362,
+     -0.012265911582751053,
+     0.18663624323872433,
+     0.393408932235805,
+     0.6197888370350855,
+     0.8903640470908382,
+     1.33618755100792,
+     2.0388610232876876,
+     2.635981243818492
+    ],
+    "end": 4.0,
+    "mode": "compare",
+    "coordinates": "local_offset",
+    "closed_end": false,
+    "kind": "segment_select"
+   },
+   "inner": {
+    "degree": 5,
+    "domain_clamp": null,
+    "symmetry": null
+   },
+   "domain_clamp": {
+    "lower": -8.0,
+    "upper": 4.0,
+    "below": 0.0,
+    "above": "identity",
+    "lower_closed": true,
+    "upper_closed": true,
+    "kind": "domain_clamp"
+   },
+   "symmetry": null,
+   "shared_endpoints": false
+  },
+  "coefficients": [
+   [
+    9.414782095559945e-05,
+    -0.0012691480054960675,
+    0.0026212464088009786,
+    -0.0018392405269022339,
+    0.000516169141461455,
+    -5.004019754038089e-05
+   ],
+   [
+    -0.008693231389430461,
+    -0.02315983874202222,
+    -0.02640257932144807,
+    -0.014307061651259483,
+    -0.005403618452388365,
+    0.0052526697079632746
+   ],
+   [
+    -0.03707785448801846,
+    -0.07387934200975418,
+    -0.05283979957876712,
+    -0.006913544041587904,
+    0.014000133779287823,
+    0.0083194850865195
+   ],
+   [
+    -0.0989558820113062,
+    -0.1271487797436155,
+    -0.01754143949105544,
+    0.0530370107879123,
+    0.04313941611564767,
+    -0.0074440415152913705
+   ],
+   [
+    -0.16386622566953596,
+    -0.06451131233976504,
+    0.1470165455293956,
+    0.1256722872541377,
+    0.01508587757715182,
+    -0.022078797888844735
+   ],
+   [
+    -0.16760741603396445,
+    0.047834909238280834,
+    0.2546839791013393,
+    0.1252183852531182,
+    -0.016678483531499515,
+    -0.02295630974381583
+   ],
+   [
+    -0.1416611851264336,
+    0.18376277338818836,
+    0.33301072765526574,
+    0.09788360709927452,
+    -0.043471545834461445,
+    -0.016854233756392018
+   ],
+   [
+    -0.0880906261792237,
+    0.33361503734329284,
+    0.38136054965367716,
+    0.05456040389567518,
+    -0.06119971587894981,
+    -0.006591712053164354
+   ],
+   [
+    -0.006072935693832507,
+    0.49021381632531824,
+    0.39887598027995347,
+    0.0033968667028640045,
+    -0.06778039791494646,
+    0.0051612251636715175
+   ],
+   [
+    0.10713425669109804,
+    0.6471987075468463,
+    0.38522030381279637,
+    -0.04823737417345976,
+    -0.06250614567552622,
+    0.015752810299331357
+   ],
+   [
+    0.25689259542585163,
+    0.7982514105807607,
+    0.34065743331773507,
+    -0.0930234271178699,
+    -0.04586826648946956,
+    0.022518033778740044
+   ],
+   [
+    0.45387235155492456,
+    0.9363527351224734,
+    0.2659972386383284,
+    -0.12303755675644783,
+    -0.01958432636466701,
+    0.02267687484023061
+   ],
+   [
+    0.7241907818405422,
+    1.0523259237211862,
+    0.16211238801727343,
+    -0.1287324220890444,
+    0.014520215638903398,
+    0.01172280661098727
+   ],
+   [
+    1.2149367573558496,
+    1.1275508068644566,
+    0.017873781333147258,
+    -0.08275845691496564,
+    0.04264615157340511,
+    -0.006739013897004157
+   ],
+   [
+    1.996591418298856,
+    1.0810444881887675,
+    -0.05392713648863689,
+    0.0033205690390739552,
+    0.014225643494253672,
+    -0.006172276956461727
+   ],
+   [
+    2.6249229363122377,
+    1.0284503925181063,
+    -0.031133813285217655,
+    0.017992212882806974,
+    -0.0054266097215734796,
+    0.0006722880132525872
+   ]
+  ],
+  "spec": {
+   "input": {
+    "qformat": {
+     "integer_bits": 8,
+     "frac_bits": 4,
+     "signed": true
+    },
+    "rounding": "round_nearest",
+    "overflow": "saturate"
+   },
+   "coefficient": {
+    "qformat": {
+     "integer_bits": 2,
+     "frac_bits": 5,
+     "signed": true
+    },
+    "rounding": "round_half_to_zero",
+    "overflow": "saturate"
+   },
+   "output": {
+    "qformat": {
+     "integer_bits": 8,
+     "frac_bits": 4,
+     "signed": true
+    },
+    "rounding": "round_nearest",
+    "overflow": "saturate"
+   },
+   "accumulator": {
+    "qformat": {
+     "integer_bits": 3,
+     "frac_bits": 4,
+     "signed": true
+    },
+    "rounding": "round_nearest",
+    "overflow": "saturate"
+   },
+   "mapped_input": {
+    "qformat": {
+     "integer_bits": 4,
+     "frac_bits": 3,
+     "signed": true
+    },
+    "rounding": "round_nearest",
+    "overflow": "saturate"
+   },
+   "requantize": "every_op",
+   "live_input": {
+    "qformat": {
+     "integer_bits": 3,
+     "frac_bits": 4,
+     "signed": true
+    },
+    "rounding": "round_nearest",
+    "overflow": "wrap"
+   }
+  }
+ },
+ "coefficient_codes": [
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   -1,
+   -1,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   -2,
+   -2,
+   0,
+   0,
+   0
+  ],
+  [
+   -3,
+   -4,
+   -1,
+   2,
+   1,
+   0
+  ],
+  [
+   -5,
+   -2,
+   5,
+   4,
+   0,
+   -1
+  ],
+  [
+   -5,
+   2,
+   8,
+   4,
+   -1,
+   -1
+  ],
+  [
+   -5,
+   6,
+   11,
+   3,
+   -1,
+   -1
+  ],
+  [
+   -3,
+   11,
+   12,
+   2,
+   -2,
+   0
+  ],
+  [
+   0,
+   16,
+   13,
+   0,
+   -2,
+   0
+  ],
+  [
+   3,
+   21,
+   12,
+   -2,
+   -2,
+   1
+  ],
+  [
+   8,
+   26,
+   11,
+   -3,
+   -1,
+   1
+  ],
+  [
+   15,
+   30,
+   9,
+   -4,
+   -1,
+   1
+  ],
+  [
+   23,
+   34,
+   5,
+   -4,
+   0,
+   0
+  ],
+  [
+   39,
+   36,
+   1,
+   -3,
+   1,
+   0
+  ],
+  [
+   64,
+   35,
+   -2,
+   0,
+   0,
+   0
+  ],
+  [
+   84,
+   33,
+   -1,
+   1,
+   0,
+   0
+  ]
+ ],
+ "constants": [
+  {
+   "dest": "bound",
+   "operand": null,
+   "side": null,
+   "segment_boundary": 1,
+   "table": null,
+   "role": "input",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "value": -2.7279213433551908,
+   "code": -44
+  },
+  {
+   "dest": "bound",
+   "operand": null,
+   "side": null,
+   "segment_boundary": 2,
+   "table": null,
+   "role": "input",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "value": -2.1058958666984053,
+   "code": -34
+  },
+  {
+   "dest": "bound",
+   "operand": null,
+   "side": null,
+   "segment_boundary": 3,
+   "table": null,
+   "role": "input",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "value": -1.5098566939336784,
+   "code": -24
+  },
+  {
+   "dest": "bound",
+   "operand": null,
+   "side": null,
+   "segment_boundary": 4,
+   "table": null,
+   "role": "input",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "value": -0.9297881666149673,
+   "code": -15
+  },
+  {
+   "dest": "bound",
+   "operand": null,
+   "side": null,
+   "segment_boundary": 5,
+   "table": null,
+   "role": "input",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "value": -0.6501554873492246,
+   "code": -10
+  },
+  {
+   "dest": "bound",
+   "operand": null,
+   "side": null,
+   "segment_boundary": 6,
+   "table": null,
+   "role": "input",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "value": -0.4201046781448637,
+   "code": -7
+  },
+  {
+   "dest": "bound",
+   "operand": null,
+   "side": null,
+   "segment_boundary": 7,
+   "table": null,
+   "role": "input",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "value": -0.21166199559709362,
+   "code": -3
+  },
+  {
+   "dest": "bound",
+   "operand": null,
+   "side": null,
+   "segment_boundary": 8,
+   "table": null,
+   "role": "input",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "value": -0.012265911582751053,
+   "code": 0
+  },
+  {
+   "dest": "bound",
+   "operand": null,
+   "side": null,
+   "segment_boundary": 9,
+   "table": null,
+   "role": "input",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "value": 0.18663624323872433,
+   "code": 3
+  },
+  {
+   "dest": "bound",
+   "operand": null,
+   "side": null,
+   "segment_boundary": 10,
+   "table": null,
+   "role": "input",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "value": 0.393408932235805,
+   "code": 6
+  },
+  {
+   "dest": "bound",
+   "operand": null,
+   "side": null,
+   "segment_boundary": 11,
+   "table": null,
+   "role": "input",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "value": 0.6197888370350855,
+   "code": 10
+  },
+  {
+   "dest": "bound",
+   "operand": null,
+   "side": null,
+   "segment_boundary": 12,
+   "table": null,
+   "role": "input",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "value": 0.8903640470908382,
+   "code": 14
+  },
+  {
+   "dest": "bound",
+   "operand": null,
+   "side": null,
+   "segment_boundary": 13,
+   "table": null,
+   "role": "input",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "value": 1.33618755100792,
+   "code": 21
+  },
+  {
+   "dest": "bound",
+   "operand": null,
+   "side": null,
+   "segment_boundary": 14,
+   "table": null,
+   "role": "input",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "value": 2.0388610232876876,
+   "code": 33
+  },
+  {
+   "dest": "bound",
+   "operand": null,
+   "side": null,
+   "segment_boundary": 15,
+   "table": null,
+   "role": "input",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "value": 2.635981243818492,
+   "code": 42
+  },
+  {
+   "dest": "const",
+   "operand": null,
+   "side": null,
+   "segment_boundary": null,
+   "table": "start",
+   "role": "input",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "values": [
+    -8.0,
+    -2.7279213433551908,
+    -2.1058958666984053,
+    -1.5098566939336784,
+    -0.9297881666149673,
+    -0.6501554873492246,
+    -0.4201046781448637,
+    -0.21166199559709362,
+    -0.012265911582751053,
+    0.18663624323872433,
+    0.393408932235805,
+    0.6197888370350855,
+    0.8903640470908382,
+    1.33618755100792,
+    2.0388610232876876,
+    2.635981243818492
+   ],
+   "codes": [
+    -128,
+    -44,
+    -34,
+    -24,
+    -15,
+    -10,
+    -7,
+    -3,
+    0,
+    3,
+    6,
+    10,
+    14,
+    21,
+    33,
+    42
+   ]
+  },
+  {
+   "dest": "bound",
+   "operand": null,
+   "side": "below",
+   "segment_boundary": null,
+   "table": null,
+   "role": "input",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "value": -8.0,
+   "code": -128
+  },
+  {
+   "dest": "clip",
+   "operand": null,
+   "side": "below",
+   "segment_boundary": null,
+   "table": null,
+   "role": "output",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "value": 0.0,
+   "code": 0
+  },
+  {
+   "dest": "bound",
+   "operand": null,
+   "side": "above",
+   "segment_boundary": null,
+   "table": null,
+   "role": "input",
+   "format": {
+    "integer_bits": 8,
+    "frac_bits": 4,
+    "signed": true
+   },
+   "rounding": "round_nearest",
+   "overflow": "saturate",
+   "value": 4.0,
+   "code": 64
+  }
+ ],
+ "raw_metrics": {},
+ "normalized_metrics": {},
+ "cost_items": {
+  "constant_bits": 442.0,
+  "critical_path_ops": 31.0,
+  "fa_cells_adders": 64.0,
+  "fa_cells_clamp": 40.0,
+  "fa_cells_divider": 0.0,
+  "fa_cells_fold": 0.0,
+  "fa_cells_multipliers": 320.0,
+  "fa_cells_range_reduction": 0.0,
+  "fa_cells_reduction": 0.0,
+  "fa_cells_rounders": 48.0,
+  "fa_cells_saturators": 0.0,
+  "fa_cells_segment_select": 660.0,
+  "fa_cells_total": 1132.0,
+  "storage_bits": 768.0
+ },
+ "dataset": {
+  "id": "gelu_8b_392ee5a95c",
+  "errors": {
+   "max:uniform_random": 0.28148715473834063,
+   "mean:uniform_random": 0.03495907290324504,
+   "max:gpt2": 0.22855151967313003,
+   "mean:gpt2": 0.044774788217126424,
+   "max:pythia-160m": 0.2611727108385993,
+   "mean:pythia-160m": 0.04478076841602265,
+   "max:pythia-1b": 0.22924888996305604,
+   "mean:pythia-1b": 0.04444040513043585,
+   "max:bert-base-uncased": 0.28076026755824257,
+   "mean:bert-base-uncased": 0.03565720648980067,
+   "max:deit_tiny_imagenet": 0.2806369178161625,
+   "mean:deit_tiny_imagenet": 0.039261067473233976,
+   "max:convnext_tiny_imagenet": 0.2766873962325249,
+   "mean:convnext_tiny_imagenet": 0.035400077103694305
+  },
+  "errors_note": "errors are the stored search results of hyper-approx experiments 023/024, not measured on DistilBERT inputs"
+ }
+}
